@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next bed. Shop quality beds and mattresses from YourNextBed.com.">
+  <title>YourNextBed.com | Find Your Next Bed</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#071d50',
+            navy: '#08245f',
+            gold: '#c9a24e',
+            cream: '#fbfaf7'
+          },
+          boxShadow: {
+            luxe: '0 18px 50px rgba(7,29,80,.12)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .gold-line { background: linear-gradient(90deg,#8b6828,#f4dc91,#b88a32); }
+    .hero-wash { background: linear-gradient(90deg,rgba(5,23,65,.92) 0%,rgba(5,23,65,.78) 43%,rgba(5,23,65,.08) 100%); }
+    .product-image { transition: transform .45s ease; }
+    .product-card:hover .product-image { transform: scale(1.045); }
+  </style>
+</head>
+<body class="bg-cream text-slate-800 antialiased">
+  <div class="bg-ink px-4 py-2 text-center text-xs font-semibold tracking-wide text-white sm:text-sm">
+    QUALITY BEDS & MATTRESSES FROM TRUSTED UK MANUFACTURERS
+  </div>
+
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#" class="shrink-0 leading-none" aria-label="YourNextBed.com home">
+        <span class="block text-2xl font-black tracking-tight text-ink sm:text-3xl">YourNextBed<span class="text-gold">.com</span></span>
+        <span class="mt-1 block text-[9px] font-bold uppercase tracking-[.25em] text-slate-500">A better night's sleep starts here</span>
+      </a>
+      <nav class="hidden items-center gap-7 text-sm font-semibold text-ink lg:flex">
+        <a class="hover:text-gold" href="#beds">Beds</a>
+        <a class="hover:text-gold" href="#mattresses">Mattresses</a>
+        <a class="hover:text-gold" href="#collections">Shop by category</a>
+        <a class="hover:text-gold" href="#why-us">Why YourNextBed</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="#products" class="hidden rounded-full border border-ink px-4 py-2 text-sm font-bold text-ink transition hover:bg-ink hover:text-white sm:inline-flex">Explore the range</a>
+        <button id="bagButton" class="relative rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-navy" aria-label="Open shopping bag">
+          <span class="hidden sm:inline">Your bag</span>
+          <span class="sm:hidden">Bag</span>
+          <span id="bagCount" class="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-gold px-1 text-[11px] text-ink">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative isolate min-h-[590px] overflow-hidden bg-ink sm:min-h-[640px]">
+      <img class="absolute inset-0 -z-20 h-full w-full object-cover object-center" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=2200&q=85" alt="Beautiful calm bedroom with a neatly made bed">
+      <div class="hero-wash absolute inset-0 -z-10"></div>
+      <div class="mx-auto flex min-h-[590px] max-w-7xl items-center px-4 py-16 sm:min-h-[640px] sm:px-6 lg:px-8">
+        <div class="max-w-2xl text-white">
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-gold/70 bg-ink/40 px-4 py-2 text-xs font-bold uppercase tracking-[.18em] text-amber-100">
+            <span class="h-2 w-2 rounded-full bg-gold"></span> Your next chapter starts in bed
+          </p>
+          <h1 class="text-5xl font-black leading-[.98] tracking-tight sm:text-6xl lg:text-7xl">
+            What goes on<br>under the covers<br>is <span class="text-red-500">OUR</span> business.
+          </h1>
+          <p class="mt-7 max-w-xl text-lg leading-relaxed text-blue-50 sm:text-xl">
+            Find a bed you'll love waking up in. Explore quality beds and mattresses from trusted UK manufacturers.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#products" class="rounded-full bg-gold px-7 py-4 text-sm font-extrabold uppercase tracking-wide text-ink shadow-lg transition hover:-translate-y-0.5 hover:bg-amber-300">Shop beds & mattresses</a>
+            <a href="#why-us" class="rounded-full border border-white/70 bg-white/10 px-7 py-4 text-sm font-bold text-white backdrop-blur transition hover:bg-white hover:text-ink">Why shop with us?</a>
+          </div>
+          <div class="mt-12 flex flex-wrap items-center gap-x-7 gap-y-3 border-t border-white/25 pt-6 text-xs font-semibold uppercase tracking-wider text-blue-100">
+            <span>Trusted UK makers</span><span class="hidden h-1 w-1 rounded-full bg-gold sm:block"></span>
+            <span>Comfort for every budget</span><span class="hidden h-1 w-1 rounded-full bg-gold sm:block"></span>
+            <span>Made for better sleep</span>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 left-0 right-0 h-1.5 gold-line"></div>
+    </section>
+
+    <section id="collections" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div class="mb-9 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[.2em] text-gold">Find your perfect fit</p>
+          <h2 class="mt-2 text-3xl font-black tracking-tight text-ink sm:text-4xl">Shop by category</h2>
+          <p class="mt-2 text-slate-600">A good night's sleep begins with the right choice.</p>
+        </div>
+        <a href="#products" class="text-sm font-bold text-ink underline decoration-gold decoration-2 underline-offset-4">View all products</a>
+      </div>
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <a href="#beds" class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-luxe">
+          <img class="h-64 w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" alt="Elegant upholstered bed">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/10 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white"><h3 class="text-2xl font-black">Beds</h3><p class="mt-1 text-sm text-blue-100">Make your bedroom yours</p></div>
+        </a>
+        <a href="#mattresses" class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-luxe">
+          <img class="h-64 w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1631049035182-249067d7618e?auto=format&fit=crop&w=900&q=85" alt="Comfortable white mattress">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/10 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white"><h3 class="text-2xl font-black">Mattresses</h3><p class="mt-1 text-sm text-blue-100">Wake up feeling refreshed</p></div>
+        </a>
+        <a href="#beds" class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-luxe">
+          <img class="h-64 w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1505692952047-1a78307da8f2?auto=format&fit=crop&w=900&q=85" alt="Bedroom with a storage bed">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/10 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white"><h3 class="text-2xl font-black">Ottoman beds</h3><p class="mt-1 text-sm text-blue-100">Clever storage, beautiful style</p></div>
+        </a>
+        <a href="#beds" class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-luxe">
+          <img class="h-64 w-full object-cover transition duration-500 group-hover:scale-105" src="https://images.unsplash.com/photo-1505693314120-0d443867891c?auto=format&fit=crop&w=900&q=85" alt="Modern wooden bed frame">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/10 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white"><h3 class="text-2xl font-black">Bed frames</h3><p class="mt-1 text-sm text-blue-100">The foundation of your room</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-9 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="text-xs font-extrabold uppercase tracking-[.2em] text-gold">A few customer favourites</p>
+            <h2 class="mt-2 text-3xl font-black tracking-tight text-ink sm:text-4xl">Popular picks</h2>
+            <p class="mt-2 text-slate-600">Thoughtful choices for better nights and brighter mornings.</p>
+          </div>
+          <span class="rounded-full border border-gold/60 bg-amber-50 px-4 py-2 text-xs font-bold uppercase tracking-wider text-ink">Design preview · Sample prices</span>
+        </div>
+
+        <div id="products" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <article id="mattresses" class="product-card overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-luxe">
+            <div class="relative overflow-hidden bg-slate-100">
+              <img class="product-image h-60 w-full object-cover" src="https://images.unsplash.com/photo-1631049035182-249067d7618e?auto=format&fit=crop&w=900&q=85" alt="Pocket sprung mattress">
+              <span class="absolute left-4 top-4 rounded-full bg-ink px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-white">Best value</span>
+            </div>
+            <div class="p-5">
+              <p class="text-[10px] font-bold uppercase tracking-[.16em] text-gold">Mattress · Pocket sprung</p>
+              <h3 class="mt-2 min-h-12 text-lg font-extrabold leading-snug text-ink">Pocket 1000 Mattress</h3>
+              <p class="mt-2 text-sm text-slate-500">Supportive comfort for everyday sleep.</p>
+              <div class="mt-5 flex items-end justify-between"><div><p class="text-xs text-slate-500">From</p><p class="text-2xl font-black text-ink">£165</p></div><span class="text-xs text-slate-400">Double size shown</span></div>
+              <button class="add-to-bag mt-5 w-full rounded-full bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-navy" data-name="Pocket 1000 Mattress" data-price="165">Add to bag</button>
+            </div>
+          </article>
+
+          <article id="beds" class="product-card overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-luxe">
+            <div class="relative overflow-hidden bg-slate-100">
+              <img class="product-image h-60 w-full object-cover" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" alt="Grey upholstered ottoman bed">
+              <span class="absolute left-4 top-4 rounded-full bg-gold px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-ink">Customer favourite</span>
+            </div>
+            <div class="p-5">
+              <p class="text-[10px] font-bold uppercase tracking-[.16em] text-gold">Bed · Ottoman</p>
+              <h3 class="mt-2 min-h-12 text-lg font-extrabold leading-snug text-ink">The Noah Ottoman Bed</h3>
+              <p class="mt-2 text-sm text-slate-500">A stylish bed with room to store more.</p>
+              <div class="mt-5 flex items-end justify-between"><div><p class="text-xs text-slate-500">From</p><p class="text-2xl font-black text-ink">£409</p></div><span class="text-xs text-slate-400">Double size shown</span></div>
+              <button class="add-to-bag mt-5 w-full rounded-full bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-navy" data-name="The Noah Ottoman Bed" data-price="409">Add to bag</button>
+            </div>
+          </article>
+
+          <article class="product-card overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-luxe">
+            <div class="relative overflow-hidden bg-slate-100">
+              <img class="product-image h-60 w-full object-cover" src="https://images.unsplash.com/photo-1505692952047-1a78307da8f2?auto=format&fit=crop&w=900&q=85" alt="Modern upholstered divan bed">
+              <span class="absolute left-4 top-4 rounded-full bg-ink px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-white">Classic comfort</span>
+            </div>
+            <div class="p-5">
+              <p class="text-[10px] font-bold uppercase tracking-[.16em] text-gold">Bed · Divan</p>
+              <h3 class="mt-2 min-h-12 text-lg font-extrabold leading-snug text-ink">Chatsworth 1000 Divan</h3>
+              <p class="mt-2 text-sm text-slate-500">Pocket-sprung comfort with a timeless look.</p>
+              <div class="mt-5 flex items-end justify-between"><div><p class="text-xs text-slate-500">From</p><p class="text-2xl font-black text-ink">£339</p></div><span class="text-xs text-slate-400">Double size shown</span></div>
+              <button class="add-to-bag mt-5 w-full rounded-full bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-navy" data-name="Chatsworth 1000 Divan" data-price="339">Add to bag</button>
+            </div>
+          </article>
+
+          <article class="product-card overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-luxe">
+            <div class="relative overflow-hidden bg-slate-100">
+              <img class="product-image h-60 w-full object-cover" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=85" alt="Hybrid mattress in a bright bedroom">
+              <span class="absolute left-4 top-4 rounded-full bg-gold px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-ink">Hybrid comfort</span>
+            </div>
+            <div class="p-5">
+              <p class="text-[10px] font-bold uppercase tracking-[.16em] text-gold">Mattress · Hybrid</p>
+              <h3 class="mt-2 min-h-12 text-lg font-extrabold leading-snug text-ink">Arthur 1000 Hybrid Mattress</h3>
+              <p class="mt-2 text-sm text-slate-500">Pocket springs with a comfortable memory foam layer.</p>
+              <div class="mt-5 flex items-end justify-between"><div><p class="text-xs text-slate-500">From</p><p class="text-2xl font-black text-ink">£205</p></div><span class="text-xs text-slate-400">Double size shown</span></div>
+              <button class="add-to-bag mt-5 w-full rounded-full bg-ink px-5 py-3 text-sm font-bold text-white transition hover:bg-navy" data-name="Arthur 1000 Hybrid Mattress" data-price="205">Add to bag</button>
+            </div>
+          </article>
+        </div>
+        <p class="mt-6 text-xs leading-relaxed text-slate-500">Mock-up content only: product names, imagery and prices are illustrative placeholders for the design. They are not live offers, confirmed stock or checkout prices.</p>
+      </div>
+    </section>
+
+    <section id="why-us" class="bg-ink py-16 text-white sm:py-20">
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.05fr_.95fr] lg:items-center lg:px-8">
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[.2em] text-gold">Sleep easy</p>
+          <h2 class="mt-3 text-3xl font-black leading-tight sm:text-5xl">A little more confidence in what's under the covers.</h2>
+          <p class="mt-5 max-w-xl leading-relaxed text-blue-100">You can't always tell just by looking whether a bed is everything it says it is. We're here to make choosing your next bed feel easier, with clear information and quality products from trusted UK manufacturers.</p>
+          <a href="#products" class="mt-8 inline-flex rounded-full bg-gold px-7 py-4 text-sm font-extrabold uppercase tracking-wide text-ink transition hover:bg-amber-300">Find your next bed</a>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
+            <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-gold text-2xl text-gold">✓</div>
+            <h3 class="font-extrabold">Trusted UK makers</h3><p class="mt-2 text-sm leading-relaxed text-blue-100">A focus on reputable British bed and mattress manufacturers.</p>
+          </div>
+          <div class="rounded-2xl border border-white/15 bg-white/5 p-6">
+            <div class="mb-5 flex h-12 w-12 items-center justify-center rounded-full border border-gold text-2xl text-gold">✦</div>
+            <h3 class="font-extrabold">Choices for every room</h3><p class="mt-2 text-sm leading-relaxed text-blue-100">From practical storage beds to supportive mattresses.</p>
+          </div>
+          <div class="col-span-2 rounded-2xl border border-gold/50 bg-white/5 p-6 sm:flex sm:items-center sm:gap-6">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAABQCAYAAAD7sIxLAABce0lEQVR42rW9d7xtd1nn//6WVXbfp95+U296JwmQBEKvAQRFEZRxxhG7P3R0UHHsZWbQQQcL4ziooCjSBRFCCTWUQBIS0tvN7feets/ua61v+f3xXXufc1sIjLPzyuuesvc+a6/1rKd8ns/zecTIel7yPW/gC195mKi2QG4cXoD3HiklzhmEEEipcc6Bs8TKYbMOH37v/+H5N5yD9A4hBEIIILxWCIH3HnA454RSaotz3OGRWwqHePDhVa579stEQUykE7zNiIoj/Mlvvt6/+No9ZPv306o1qO/eSRfQrRmsjkCmOBTjDPbtP8aw8KSVBihFfzBiNMpYXl2hs7rG4cOHWVtbp9PpcPDoEdY7fdbWeqIY9bGDY/7qPW1eecMuEt8no8Ldew1/94lDFPEZQlSrSKWmnwe38fkcHu8FSmpyawCJEALnPUIovHBMHuE1Eu9EOH9K4p2D8r2Et2x+TM6bL8+n94JTPyY/9/y/eGy+lkpYYlGgsn289LpZ3vxzL0fmBzl28EFWllaR6S5e9eN/yMduPcSr3/C7xLNnoydvFIzJ4r3D+fChnHPTN9/89fQPO48/4XP5TT8IxqmQctPvxPScBqMrDLn3aDNipqb8NRefRTJc4yPveCetuMIl1z2NC57zTKhk9IsxSSvGKUWjVqXfi/n7P/8/3PWtB9ix6yxmZheYX9zKwsIWztx9BlddcSUzMzPEcYwXkJuCfm/kV5eWWDt6gKK7j0V9DDs6SpZZrmjXOTJc5OEjGWv9AYNxRjEeoaVEOVmeBw9Sg1AUHlKd4IRESI0XEuvBORFuSgHOgkci0GglAY+T4H04n1IpcLY0IAde4AFZmo7HUT4z/B75/9SgTn6Ev26cxFHhtrv38fD+HudsS6k1Zuh1M3KlcLbA4xBYIuHQk4s8uVOEEAg8YmJcEwuefA6hAItwvnw+CDbuZrFhNciJRW0yOOdcONHl8+I4RinBeJSxONuiVU1Ye/BBKh1HA8fef/4qg4c6XPXqV1K/5CIQKUZFWCc597wr+KO3/Clv/dO/5K1v+2uGmSCt1CmsR6mISqVCvV6lVq8w22rSnmmxZcsCZ+zYyvbtC2zduoXZWkE9sWhhiKKYG7+nQuGUX1tbp9dZZ21lld7KGp1Dh1lbXmNlbZ3Vbp+17oDu2LDaWyOzgmHmya0QDo0XEYVUIDRKx1ivEDLCO4WUGo3ESxXOn3fh5E68oXOocMIIZ3byK48vI8M0KqCw/688lvM4AUIobOlVpayw1NV86ov3sOuVlyKjKpVGE2/jcDzOgskgz4LHmhiVlBLhfbhrxPSWOa1HOjH0PcHXSggxJ4RT+I0TCFA4SxSlgGNubo44qeDSOroxT39pTEunLN1zgA8feRdPe9Ur2Pq856KbFbRSFJlHJQm/8As/ww03vpw3/ervcO+9j1JvzYLQgGS9a1ld63H4yBCTP46SjrwYEQlDmniSyNFuxMy3KiwutNi2bQutZpXzzzmL5zzjOiJrWH5kL/m+RapIqrU6TkYMcsvAOYYGjgxGPN7pcbjb9yvdIUtrfQ4cPkZnfcBKZ12Ms5w8H5LnBl+eUoFCQHnxZHlDq3CnSwVe4oVECoUTwWNNXucm/kxshETvBAgHPnhKGaL3v0lIDDaucDLG2gaf/dK9vPIFl1GPKlTqLcxIo5TFjNfIu4exVqCdA196JyFUyKlk+N5aixCgVIS3wUMpJXDOoqREuPBZBIALd53A4V24m/Aei0MIPyOEeI/3fsZ7L5yfGKlAyQiHRMcJUa1GXyq2X3YF3/87T+OrH7iZhz71BWZyQX15xOfe9recf99+rvjBV8NZ24nSCGsNQmmufcpuPvDev+Qtb/kL/vZd7yeuzBEnVSItUUrhnMNIQxxHpK4g0YI8z8h8ztK649hKxr0Pr4FYYdA9ynNvfAovf+lrIR+x8sBXuPmP/pQdKiJJEuIkodJoEjXrpPOztLcscvGNN7D18ssYSsXh5TWyIhhQnmW+3+/S7XZY66zS7SyzsnSM5aWj9HoD1tbW6PZG9LpDxllOtz8U1oI1gsJ4cifQaJyDKK4yyi3oBESMFRIvYuI4xnqH9xapJFIEJ+ismUYNh9zsHTbnI6dM3VxpVBKHsxapFUIl5HmF/Us9bv78N3nViy7DjMektRQz7vGUS8/iHX/2W/TGkxtESrTWIWn0Hm88SFBl8moLUx7L5G4S5HkeQqUIbnNyTH7i6kTI26SQgFPOuTmkUMILpIA4rWCtRZUXPneGRmuG9bHlL//yr3jmtS/nxT/9Szz1xpu4+R1/w9Fv3Uu72eKumz/Pffc+yCvf+NOkl1+IqsfgDWjNbEPw+7/9UzznWc/mN3/rD3n8wAq11nw4Jq+J0yrWFgivyMYOpeMQyj2IKCREEo9zKTvPuBBUBZxH9SyzQ8msNQhXkBfL9DiASRQjJXjU5Pz7Ky5DpwmNKObHf+aNHDy0wtzCAlu2LNJuN1mYn2Vxyxxnn302l116IWmckEQaKSV5VlAUnnFuGA6HfjTKGPWHDPojVte7dNa6dDsd1ta7rKx26Q5HdNa7ojfIyHJH1rd4BCJK8C4ClaB0De83UpnN+ZmQ8oQCa3NIOt7wrLUoqbA25MdR0qYYD7jl1gd5xtOuYLbWxNuMpYMPsOOsy/mhVzwV62P05H2dc8gyHAYrFxhTAEzveCEVprDESoWEeJJhSjV18R6QskxAywM3zqJUVFZWHu8gGxcopfEeTD5GYGm26owz+PzX7uMd772X5z7jTv7bf34jL3jrn7D/Xz7KZ9/7T8ROoo71ePev/B43/sArOef7Xw7tKuARUqAUPO85F3L5pf+b3/jtP+KjH/8CteYW4ijFWINwAiEkOopKjxySZqU0HoU3BQLFzh27wYTrMe50qRhoyxQvPUZJjPAYD5GBubjCtvkdQJX1nuXQsYIDRwyPHT6KtYfDxdQKKSWxFlQqCfVqhXq1QrNRYW62zUyjzvxsi4WFGWZadWZ3tGnXK9Qqmlh6cAUCgynGDEddxvnI97oDjhxd4dCxZR7Zd4QDxzrc++gxcWRlldy0iatz5IXf5K2mGTNCyJOMSghxXMXqvQ/XcHpdYwqXE0Ut7n14P1/42l5e/cIzcdkRDj32Db58y0c5cnQdISO0BVSUggweS2tJVvpxqVSI1S5AEEJ4UMHwssJSGEthwfqyihHBY7lNxyulwPoIXwis91jr8TLAF9Z4kjQCl4HJaNVrDEeOtb4nnd3Fp+94iGe+9sf4j69+OW9+40/ww1ddyyf/7C84ePfdtKKUT73rPdx73/287Od+AnYsIisafAjBWxYkb/uTX+Lqv38Kf/TW/8VwMESrClFcxTgfjEtLrDXhmN0kYQ6fd+vWreGmiRJGa11iJ5DOYYxBC1AiuGQtINYxUXMWvGIwMozGEpHMEMsErWOMCxdTqZCwZ86T9yyr3Qx5dESiVlE+VFNKWZLI06hp5pspM/WYuZkEnw/ZuWWG6665nMvPPgO8xa51GC7OUKgLyNMqI5myNLb+/R/7Eu/4x0+Ktd46yBpCRRtG5OW06NqcX08NCQGb87Py+VIqkOCsQEZ1fLHAxz99By+44SxaaURMQSJ72P5eIp0gjYfeICcfW7z3FEUBUhAnCd57LAFqmMIPhcHakHDHaTNEPQmo8mBU8GITK7dukwdTIoQ+CVpHSKnJC4uUkkrsmZtpUhiJdSnWaaK0gY3avO1dH+TFP/iTHFEVnv/7v80Nb/gPrGloxDWWv3I3f/MT/5nVj30eOjkUHi0FEtAC/v3rn8P73/sXnHNGm/F4GWvGCO9wxlBk2QZeZwuE8AjpkQq2bd8SPostGCyvoLxD4ZEypA4T3M5hqTbqMNPCSuj0R6ytD9FRSprU8U6CVwgiEBFCxkQ6JYrrVCozNJuLSN0kSmap1LYRJ1vQ0RaMm+fwsuCu+5b53BcfxNgWN97wCvZc/Gzo1njoPbfyyT/6Jz791vdx8x//I//6l+9h3113s70R859/9vX80Pe90Pt8BekzsO64ap0SXwR3ktdyYlJQCITzTGo458I501pjvcJHTR452OWzX74PnQb8c/fOLczO1HFujL7+xn/HY/uOUq23yCwgBUoojDEhARchNjvnwgnVGiUlmRW89U/ezgd3zoHPUYjpyd6I33aSPM5575Ux4QPquEK3m+MJXhJvsWbsFxbmOHpklSwX+FjinMCLiPr8bu589DDPfs2P8Kaf/TF+5AdexrkXXMy7/+sfIg8cRvVG/OMf/SmX3PlNnvlTPwpzTVAGVUmQHs47e5Z/+eif8eu/+Zf8w3v+FR01kCJC6xTnLN6C8y7kit5QSWIWFmbDmS4Mw06HVGmEA4nDOh8wK+coJNTm2qAVRsJqt0dmHalTDMcFSZJMqz58+a8IOJdQgsJY0qSBJBh0rFKEK5A2p6IqPPdFz+K1r3gRzbkWHN7HrW//B+764hewq+tkgyG6VuHcay7nGS9+NjuechE0JEvDES96/g387d9/kF5uEMKBE5OCfJpjPdFjGgYd6EhjrIUSsDUWlIhBN/nnT3yd66+9iO3tFm6cs3XrIr3uKvq+R5YQMkYLj7UOqYO7dtYiFTjjiRKNtQZZ5l25UsRJnU/c/EWwRWl84vi74riDtPcopRatccg4wuUWnENVKyQqChauFZVKhdXOiMKCVjEGiRCKrHA02tsYj3q8+b/9OZ/90m389R/+Jq/9iz/jM3/0Vh74wuepW8GDH7uFYw8+wve98afgivMg8Qgl0IAV8Du/8Qauv+6p/MZvvYW1tR7CO5SMyxxSIkTw2DPtGvMLs8HnjjKK7ogGGqzFlwZgnUNqTVaMWZyZBRXC6eraOllhqDcSvFc4AiKvpERIkEoj/UahkyYJUnoi78Hl2DxjphLz4mfdyA9/z0vQiWZw21f5zH//EA/cdhvKGqJKQpbEXPii63j+a1+NPu9sSBWoUKb78Srz87OksWB9bECWFZ73uBM7I6etEENhJqWn8A6hJCCxeRHOl3dEcYuHD63ykU/eyY//4NWIqMvi4iIrxw6hha4hpcS4kMgGg1LIMh+QWlAUBUKAKYqpteceksYclJXkJF5P8KnNLR2lFEWWE6cKoTQ2LoJLNXmJZlvqjSrtdpv7HtiHR5PnOSqplRedUHanTSpJhU9+9Vs87Xtez3//1V/kOW/6BS647FI+/Od/SRXB+iP7edsvvZkXvOGHOP9VN0GikUlInK0SvPiFl3PVle/kTb/8u3z2c7dRrczgsUihQXistdRqTVp1CeMMBgPG3S4iwCYBKirhFa/BSElzfgGUREWwsrKKVjEWj1IK6wVSiJAOTM+VQCmBliCcweUjwLBzdoaXPfv5vPqmF0I24OFbPs2X/+Wf6ezdS8sJ2mmVsTPsefpV3PD9r4QrL4VUQqwBT+4M3luqjXnG+5Zx3oQcGY/wmyDJiTGVx3IiBHFctagk3hi8kmilQSmE8DgvMWiiZAsf+/SdvOz5V7B7po3AsW3bVrQrvdMGiCFwdlNbxjmQ5UGp4/HS3G6CIQhHLj3HJYNCCIw1ZSIm8DYPrzUFYlIOW0u9GlOtxQz6Q/CSJKkwLgqcIyT63iGUQkdVak3N0f6Q17/x13jDD76CN//Cj/LjF13IX/3Ob5E/foAZFDe/9e0c/daDPPPnfhzmm5BoQCE8LMxK/up//Trv+OuP8Md/8g4GfWi1F0POYTPmZtsoSahKVlfx+Riw+LIVY4xDoCisZWwL5ndsBRE8VqfTmaYEUkoUJcIug3HjDLGWeFsQC3D5kPN3b+M1L34eL7rh6XD4EHf+9f/mjk/ejBgMqMWamnWMKinbr72SG7735aRXXgyxhEgDFrRgOMjQcQQ6QSiLsYDXx4U2T+kqSyMPTkKcMgxOW27WggztO+NNyJ+9Q0iB8zGFT1ntS971T5/m19/4vRS9AXOLC+hv28uUnFCqbjqAEvn1GyAWdnN/tMwnJsd5fPtBIoUr7w5Ho1ajVok5dPggeTaA0Rpx0gbhEVi80EAEFoTUJNU6spLwZ+9+H1+5/Xbe9ttv5g1v/0s+/vu/yzdvvpkttQa3/+vN3HPvvfzEb/8qYs+ZqGqMjARCKTyS//gfXsa1117LL//q73DvfY/Rbs8isOzavg1nyspvfR0zHuGFo8BN2yrOe5ACF8c05+ZDbqpgZWWFKIqIoqj87B5vKY3JoBWQ96lKz1Vnnc1rX/FSnnrZ+Sx/6x4+8t//gL23fRU9HLCl2aKPpWstV7/guVz+shfDRedAPYFIUXiDjATeRRTGE1VrZBZWV/vcddddeGsYDkY4UQnX6LRdlGl5eFzHZHq9N8rHDW+GAm8DMqaqWFp8+ov384Ib9/HMq7eTrQ3RT77VJE+D1E6AsDJuM4XVyzti2sM4oSqx4bVS4r1l65Yt1NOIbVtnuPKK8+iPoNvNGOeO8diQW/BOonSMlBohFODQlTbfeHAfz33Nf+BXf/oN/Ohv/RfOuPwSPvrnb6cRJ8jDR/kf//Fnee0v/Rzbbno+oplgbcgTlNRceskWPvi+P+XXf+OP+cAHPorJLXPzbZwDlWdknTV8yWCwzuEBJSXOeqyEHEFzywJ4gZRwbHkZHUfk+ZgoruGtJ44ihDXkwy5KOp77tKfw7172Es5t1dn7la/wzj/7nwz276OpJQvS0ZOCY9Jw0UufwzO/71WwazvEAtIElAAt0CLCOgILQgn2HXP80/v/mbe//e1cdsn5/Ni/f01pCCoY+KQFNzGezRe+vEl8GXUCniVOaBJvimDT95AYJ5CyQe4X+D9//0muueJHSWvzG+yGJ+4V+SfVUzrhB2VyOAG43KZou+Emi6IgldBuVGikkl9/0xvRSRsnEoyHbs+wtj7gyNFlDh0+ytLSCgcOHeHIkaOsrq2zutphOPD0O6v82n//A27+1If541/9JX7kV3+Jv3vrH2OXV5BxxJ/8wX/lOfse4wVv/HGSWlKyDBx4T5Qq/uD338j1T38Kv/Dz/5kkcaiyzu6trSKsQep0GtqllOHzCImLFNHcHEQB7B2PxxhjqKYSrRzOFmTdNbbPzfLil7+IVzz3GbS95f4vfY6//9IXGTy+l5qHViwYjPskM02ec9NNnPOi58GubVCJQw6lfcDahMC6EKWdgPvvP8J73vdR3vP+f+XI8hpKWLbtOJNed4AxBhnLaayZsEtOup6TfGvzv1MPdYrnl99LGXI7oWoUxvKtR/fxDx/6Em943TO+vWE96cemrqf0Ajex9LIzv5EsTr4Ov9ZKUAzHbNsySywKGtIGwDSSoCOaVc3OrS0uPb+FF+ds5JlA4aDIYTj09Hp9jh7cz0P33M3NX/syr3npS/j/3v7HfOOWz/LwvfdSWVnm05/4OA8d3M/rfuYnaJ9/DjIOJ9D5kIK94nuewaUX/xP5eIR1IfHN1vukSIQNsItig0LkpKIy04RWE3ygt3Q6XZSQFFkfm/d42hWX8tIbn8Hzrr4Wt3SUb3z0g+y/4w7s0WNom5MWI7oY1Lln8syXvo7zn/0MmG9BFEOsQEmQYIwDoUKnwsNtd+znf/2fd/GZz32FbndMWm/Rai2QDddoVGsMh8MpwImXx0eMU0Ugv5FmB2/mNuX0ZTqz2fh8eL2KNLkZE8saPl7kne/7Ajfe8JRvb1jf1luVfyzQOMo47Tl9q2CTZ5tUkZVIcsbCHNXxkO7dd9Oc2QFpFWpNRKRBlXfGxFMoCVKQSEWCpl4RLNYanLP1Iq676iJwDkwBznDN676Pa6yDooBOjyMrSzzwwAOcXUuZ2bk1oNIu9Nq0Upx91nYiLZE4GAuGa2tEPgCFsqR7SM+UbyUqFWi1II7JC+h1lti9vcXLX3oTL3zOszh3W5Xlhw/x0b/6Ux6/43aS/oDUGmSeY7XgnKsv5bqbXkT92iuhXYc0puzf42QwqqyASCqsh/d+4FP83bs/yBdvvRMR16nUZmjOz+O8QAvDoMiYm20xGAym5ILTXcdTRqMTIs9GJAoeWpRhFe/xTpDbnFhHeOEpbI1e0eZP/uqf0eXT8N8txWLKhJQb1ccJ7+WdO/nOKA9WOEvkPbtnZnj087dy85/9A1uTNu1GmyipUGu2SFstWvOLNBYXaG2ZJ2q3odWAeg1qDUhi0Co0yKUDFfIKJJBEwa1VazDbYOue3WxVCmczrLeBqqJLgp61odASJjA0nKO/ukaMRAqB1hqcCXeqkDjvac7NQC0FKZHO8Kd//NtsW9xKPhjw1U9/nI/fdicP3fYN4uGIVpLgYkX7rF1c8bRruPrG6xG7dwXPFEuQMnQwEEglcAUYC4M+fPDDn+Rd73oP37znAeJKi+bMTmSclKQSgXce5w2VNKLRrLB67NAJl2lSnfpwPcqKa0J29WKDAzYNCVNSQeg2em/LxD205XC+bPkIsqIgjhOMmOMrdxx6EqHwiSgWm6m0m3hYJ+Zc/jSvC5WvpxJJtjea8Oh+FkeGrdkIu9zFWVgDDIJHpMBIyUjACI+sVFGNKqJaIW3WqTfbzG1ZYHZxgbRRY35hgebcHLSbUKuF0JJEgaioJVIrpPABOUWgPRCVnQZjwkVGkHW7xAgiqfDGIsvPFQzLUG22gmFbQ5JoLrpgN1l/yIEHHyIfrFCpCJ7z3BvYPb/Azh072Hr2Gcjt26BZKSGDCKQvSQWhmBEEB7v/wBrv+rv38YEPf4zHH18iqjSZnd+NFxrng9FNoINwTj2InHq9yt6Hu7jy8opNybt3gfc1Sd5P5bVEWVBtDptC+LKFJabX00uBCsQadBxhbIEQDaSaRz+hpzqVUW2CJyYhTkiJx59ES34iirYsQ4vwjnqc0EgT+r0eFSFIrEdKTWGLANQKgUFgRQD7DB47HGOGQ6wIZMGeNaw7xwM2D3QfGYhyUaVCUqtSa7WpzcxQm5mhtbBAc2Gexvw81a1boNWG+Tlo1EOyJcr8Y2Qw6wMiJFEJj3jrUVqC8Dhjac6XCL13oXoUAhnDpVdfyeVXPyWkKtaH/70PVV2ZNwUI3oWfOYdAM+xn3Prl23n3332Qz3zmVkaZp1prMz+3HSsU3rJhiITXGGOIdIIpDEpDtZbQ7w/LilASQCBZcu/dcdCCE5Qphj/BWciN6yXA+pNxKSEEXohAxUbgnQIdYX3jeAbpSZ7o21SFfnN+dQLl4omMddqrEh5nM2ZbNd+MNEeWVlDWYosMKWSoxvBY5xDWIktWgUZOaR/GGZQKJ0opBaqygXB7yHtDTKePOXSUZec5jKAQAqt0+D/SiGqFuN0kbbepz8/RXpxnYWEL23SCX10jFoC3IRQIHzAsH/zBGTMzkFkQuvQPBqV0MChvg4ec0IsQAWyUAdEGDyp0NLSO2L93H3/7t3/HF7/0DfJcs2P7NoaDguEoo99bYWwKvBd4FTj3XkuUjojSCjbPiVQBNqNRS1hZXcO6QDMPIVAEvv4kPzoFA3iSsjjnTk7sxSZHU15nP3kfKUt4IqQUqAo6tGTE1KWIzUMPJWHvOOPyp/ZAvkR0px7Jb3TLJzjXhDPvXcBNQn+koFGvkypB1ushhZ8adRRFGJMjpEBLifUbTW7nHHhLrMohAx88iCxPnArMcRpaB0/nHF5LhJJYIcOkjVB4B7Y3wKwPKB7dzwjPWEmOKs0D1jGDpiYDM9aV3PQJ0NtAMrjzPvinD8PCPCzOwuwMVBOo1AJMIOS02ECFHGqDTBdOnPYKM8rZtnWRX3vzr+KspzCBbjwYjOmu91ld77G63mFlZY0DRw5z8PBRltc6rHTWWVnuMBwVdLs9XN7D50NGowyhkkAk2ASGnkTy88eD2Uz6hyeWkX7TRZ94OBHsRnqBLSOF8x7v5Qk5lvcn5UOnrQpP8befMJyexpNFCprVBI3HZmOstYFmaz0eu8FitRYvBKHJXrZLhMRaG1oxMpxCWY4BSR+s2mUFAtAiJOneeqwrSsZBGFAIrReJRyFUecJtcDje5URJPKUTTQdOvKAqJHu/9BUeuP1O1j3YSkLUbiIqFRoLc9TnZqg1G9RbTWbmZmnPz9GYm4FGI/yfJqAlKFWGDgmMkVKSyNA/S2PF3GKTs7bNgDgrGGbEtM3mJQzHsNYxDAYrLB29nzit0O12p7z/wFJRwdls8lRClLnW5jA4ZT6I06RE/riiTXqmaZCOI4rcYo1HM+3zbbJYwIvTGJTzGyBniGabvNkGzuE2vdeJ0x+bq0JjcuZmQm+u1+shyt6XUAIs09Enocq7RBqss3gvCXz9cBCxCIm3t5tATAnC6w0CG64Emctj3wTkTk6ON6FpXlImQ07nCowrSg/qp2HXW89CpcLQGGbjGJMbWO6QuWWKRx6nh2etvBCWEt1WEp0mJJUqUSWlOdeiUm9Qn2nRnJunOTtLOtNGtWagXoV2C6rVUNXGEcQx2ADBCBkibV1AfUHD4iIXnJ1w7wN76ayuY41AR/KUXZMARRwPZotTNKGFkBPc4DTDYSHHlgSjkqVh6uNaLxyPih9nqZuNxG/8oeNs5zRe6cT8S0iPJxD1vStozjQ52uuyt7dOZAqGKieVGqUFsdQI71EuJKtKJAjhsd4HIpp3KFE2qZF45ZHlpMrkDlQlC1YKhdaTqRY2coRyUiaU1G6D++9dMAbnNjzVNPH1CBzS5FQdRNZSFHZq1OGml1gm9GdVRmyH6Q0p1vrk3rL+kOFIUYTBCCXJnaNQEtIqPkkQ9QqyUqHabNGYm6E1N09zfo6ZrVtpz81Sn5+H9gxUEmhqYAk57JKNxiJOqpgSW/QngaPHs1JO20F5gjx78r5SyjAiZm05cKPQgoBHiBPDnj8hlfInlHf+hN7gqUA2MfESdsp+8CWbVIXsFukKFrYvorYsctkrXk5+dMx4ZcBgtUfW6cF4iBuNcKMMURgS4UmUJpYC4SFRCuVdGAkVkkiEFobzHlwgq+EcWoZJF7G5mvEmhFARwoVz5jgWyUboAyXC6+UkpAQuM8750Mk3BcqDQmKKPITXKCrJg8EIXVlBR0JQ0WGMq0DhkzQUjeXpK5zHFRZjwufO3RrOH2ToPQPn2FeSMJVSqEhTadRBJwybnm3Pu4Adz3kho/6I3DVKoqXcRCKQTzye6txJhnbKls5kZBCHK6neaIXzFmc92nu7yQVuNi553BucaHFCfIeI6uZB1ilLwKGkQ8WKaG6B573hx8HXQNag8JDl0O3Beof86FG6R5dYO3aUlSNHWD5ylF5njdXVDjbPcKMxrsjQQqKlIFKKSCq0dGH4Q2mwjkjI0PtG4H2ExBEhw4CuDEa6MeYWjjMMfThsYRAyzAN669BaBgrNVH5gAzh0OCgCCCtlCCfSg83zja5DWSQKIRDWgg8hNvG+pH9HpWctkXjnUV6idBJwIueRhWd0eAkRxdj1nMH+Cr2lozhr8SWLw5ettONDnd1oUp+m5zvx2mJSCU4GkE80vAkIruS04NNKhDtyEhsLZyYIUwgFzpXFi2JT2RiQaSkDFLMpRltXTN9rMu3jJ70l4UqKczkeZjMk1tdbTXzagLRJYTRRWgnoXz0NNGOxi1heybx1zFvLHk/4/XgEowy6HUx/QGd1mfW1Dp3lFYbdddaOLjHq9OgNB+S9LkW/j8xyyHPITfB8CBIkiVCkKoIsI1EyJPVKoqSchscoiihMGIeCcr4y0iV9JACoHofUorzzJVpJjCkHNkpPOeGoTWQN5DRhlhgzgQfA2IJwCULeJ4XAeYu3Hq2j0PoRDqEFUjkchtbcLKv9PqNxjoz1BmuhBDaDjMLJBnW6oWO8wyM2jOqExxTfEiX5sXQ8OraHMFbghURFCVoFsrxAI1SYyLXehw9U3tXTXN2aaeXsvUeVZDalVHkyNwYxpnmid0E8w1u8K0gTSaPR4Eu334NHcdZ5l9CajZmbm0Prje4M5SS6JOghmMwQVerItkPt2oW2OfPOMh+pAEaWoRfrQ9+w34PBALo97PIyw06X4VqHtaNL9NY6dI4tM1jrYEcj7HqPmnXEeU7FQOTFcQMUk3aR8ZJcOKwXYUBTy9L7BbpJqDBDSNUqjJthN3I3rUSYWiqLi9K2EF5OMVqpRXgNLuhgCImUYLzFOYdWUShslMB4h4gS1tYHUF4L9x3kSyd+LZ6gmv92qIG+8ULBynrG8tqY3tgxzgSQIGSC9RpkjBAxkargpcS6HG+Dh5NR4ERZQmtk0lR2zk3HiCaDsFNcTQbinsQghaXZiKk1qrzvgzfzL5/4PGl9gWpzlmq1ysLCArOzs8zPzrF1YZFtWxfZumWe+flZtizMMTebEitAg/IVUB6KDC8CYzNQWiVYCbONkLFbj3KOhhc0PGyh7J/kFrIx9Lqw2oH7H+Ejf/bniPURkbEhD3UeVeZdFk8eK44Yw8gVKOuJhCB2glRKIgexDeExiRTZOEdrTZRoiqJAS4W1BVEUpqFcoHyG+10yRf+LkjkrrcdZj8AH8FgFsNh5S5IkDE2Bl4qZ2a08MrZ4a3G2KBv4G9iV9HJK2zyxDXdqY9koVp4UXap0Ifq//OxN9Eaw2i04vNznyFKXQ0dXOXxkhWMrPbq9dXpDy2jkQaUkURrGf5wCq/BKo5AgI0SZ2Ab36U+qvoIXsUhhUdIjjEErR61exXhFrbkFGbcYZ4rROGd19QjGHAhAalEEo/QBaa/VE1rNCrOtKkoWXHrx+bzqVTdx+eWXBo9p7YbKjZbTY5IKpNYbIKUUUAsDHt5XYLaO2rkd4oR1Y6mp0FsTNuQ4lBXmSDiYmeH7f+an6IyHdJdXWV9Zob+6yrDTZbC8Rm80ohiNAwNVCorxkMgrFJ5ExljnUTYnEpIkjoiUmHp16fw0PCohw8Cr8GAdzofhFakCR8spgbEeqyNUXGPl0FJp0JrMPXG1xykM7PjnfnfsBC1Hj9GWMe35mHMWU7zaghc7MYVnnFm6vTHLa332HV7m0QPL7Du0ytHlAetdQ2401iQ4mSBVihMaSTzVi/IiDKlOtCBCFWXCYIJ3CJuzfWGWYXeNQa9HkiQgNamugA/EOVVVIYHE4G2BFB6tFaNxj8ceexxxxla+91Uv5UUveA5nn70zEP2dwVmDNYHiEiURjAvQIYHH5lAYwPLoIw8xLAzbzjiTma1bEXE1PPfIEjbLUaW6TsgnglaYk5LMCxo7t8MLnk27XqWt1IZqjLPQH8JoDOs9+svLFIMha0vLdI4dIxv0WTlwGLO+Tr+zjhkOMb0+djgkNpYKkoqEyIOWQeYokhLhHZGSoQKWAmtDfjWyBS7W+FgQNZqs9/bhKcHjE3IpJ9xUqeaJIIbJSP4GJPFksHA/9XA6EQOs6eKtDJ1rFzrYCkXVS6o1zdZWzCVn78TIcylszPrQc+hwlyNLXR7de5ijS+scOLxKpz/E+DiMdbuA9MhA1/BeKiGEQEhBrDTCO7Tv+oXmAtXI01k9jPYG7zUREUKpckIneDi8wYkCk2eMs5zrr38a3/t9L+e6pz+FelWWJb3BFFmAICYws3Ow1mOwdy933n4Hjz76KKNszNGVZfp5zpnnncszX/AiCutZ7w5pt5uAZ9TvoqZYXTnYGUo4CuHp2Zwt27dBvYKtJYH/7hzWG7SOEdUY6Txi93bq7nwoDDN5ERyAsaCikPuNxzAcwcoqrKzQP7bE+uGjrBzYT3d5lbWlZca9AYN+HzMeoZxFK0EsJcI54ijCeYGKIwZVgW63ObbexUs1nRISHM9A2Tz/+eSZwd+ZXJLG+Qn1HC0C4u6cBe+wIpC5hMmwrgdOEAvFgtIsnpHgdteJnn4Z49wxKizLK10OHulw6NAqo8whZExnvUtWWEZZ7tcHQwbDjFFmKcY5Nl9nvn4mbniUwcpjyLyKFwUmH5PUmmTjkIs4n7NjxwxnnHEmZ599JjfccB2XXXEZzhvS2OJcVmpPOBIpQ8I+HsGRY9z+8U/yjc9+jiOPPw5CMdYCX69z8fVP5xkvfRmzu3Zx5733819+9hf53d//PWZmWoBnuLaGKNkKzoXwI5XAOocRgoG1zO3cVjIubTkAq1FChwvpHA6HEp5iNGTfPQ9yzllnQppCEuPHQ0S1GjhlwsOOreChDtSFYId3AW7JChgNoTfErnfoLAevt3z4KP3OGp1jy4x6XfJBj1EiWVeK5eEIJyTG+QA3lATFzaHPi7If7J94xuF0edjxAzUhfAux8To9nQP0YMvRLK11AOvzAPRZkyEJSSl48jzHOUccJ9jMopHMRBWqc56tjYSzF2aRqkqcVPFCYWxo8VgHhddkeUE2ysmHfRZnI9zgAK99xfUsdwqyTDEYezr9IYO+wbsx27bMc8WVF/D0667l3HPPJkkSzPgA3jvyPFzQNEmDQXW63H/bN/j6pz7DvV/+GrI7YK5Wpy5hy64dnH/NtZx91ZXMnL+Hr95zL3/9wfdz622389jjBwKdN6CrrC0fC9iSjqbSmZOerZWCPFIB9cYzGmYoBUmaTOkwQghECTtE1SqjIuO3fuM3uGjPHp7/vBfQPvNMMNAdrhPVaqTVFC9CpHZlMaaqlRCwSnxZOcecs8w5yznGgbWh8Bh0od9jMOiwEkuOdnq4sor1zn+3adKTwiuPb/+IKbyk5QSeEh4tNdY5xvkojNgLQSSjkPCKABJ6Z1Ay5EmmKKddhMC7AukEZpwz7KwSxQ1i38IL0KWGqZQSpxReeZJGgiBCCYMsjnDNeQ2caIFQKJWAkBgHWsc02y2cVKjiUfbf9zhxWqFSa9FotiBOMc5x7133cMtHP86j37gT0+mRWkGrUqdWTZndMcvTn/9Czrv6Wqg1uf1b9/CWX/8b7njwflaHQ3pZTqVWJYlLxoXJ6a11UKU3mlS6xnmEVuQeCqloLiyC8dxx+538z7e9nV/7jV/nsisuCMJ13mDNhBsmuOTaq8g7Hd75h3/CzX/1dzz3hS/mB37sR2kuLPDRj32Km2/5AlG1xUWXXcEFl1xKe7bF3GyTWgLVuKRuKQlOgojKso4g4dRIwTSpmgUeefQxjqz18UqXyoknBzG5uYX37TOnJ9YodZPW3+Q9SxxLKRUYBSVLwDjLeDzEmDCtnOejkDtYGyZapCCOY6I0QilNkY1QMkLJCIknlwWRLFBuhDWCNE2D7KAp+2gq4FyYHmkUh8axs5jBiDiOgyiHlei4glQyqOCM1rBe41WCMY6RkKxJRWHCiLxWiiP7DrB9DnbfcAFqbJCZZzAYsN4bMHt2i0Hc5f2feDdfuO0O9h05Su483UEviJtlY+bau9m5WAXTAzdkZfUQMvKMbYYXECcK7xxjU5DJiCLSqHYbEOSjMY889Chv+k+/zK/8+q9w47OeiikcOooDaJxnKCm46vnP5ard5/DW3/w9PvGBD/P1W7/CS177g9z0g69ltjbH297xTj72ic+SI2jNLZKmMbVqQrteY3FxnoW5ebZt38L27VtZmJtlcXGeei1hpllFaEW/b+lZT3ecCUR9Kj3lned4TRA/9SzfSQflRGWaJ/Jq2ph8Q/BDgPShMSwwxFFEURgQDusLjM3xVmDsGPLQFijGBZHWxFEFj2bUH4G3JLEmkhKTZVQqlRKtLlFkKSisCcmlhSROpwdaScLXxmTIOEW4HFdY0iihKAbEKgoySvmIGInNLXG1zp5zW8TntVEOIiHRxOXtKRBRkHaUc012X3QjhRUMhyP2HTrKarfP0eUOeeHxw/2QO+itc/Dwg+T5Cp6ImooYWQIdJEmxsSTDQ7MKOI4cPcRMs8H6WodfeOMv8oY3/Bg//hOvDxRjUyCVpihyIgecu5uf/6M/4K9/7w+57TNf4B//2//g7ltu5fW//Cb+4V1/wQc/9ln+8u/fw75jPfqdgkNHuwi/hLWPBRE0pRDOoiSkaUS9UaWaQC0xPO/5z+CMs3YzGuehtVRqyArhTzGd4zYNsgrEk0jOjxtkPU3PcZJz6Ylmkyx5zkVRkGVZ0BbQmlajEXpi3jEcDhmNRhRlk9V7Qe5zitzgXYZ3htFohHBBZyvSkiStYk1OURQkOkIKSWE9aW2W3GvS1izZaEwaO5TIGQ2HRFGEiqtInWC8I9aSvMiCIou02NxSr8QYkyPTCGt7YSIYSe49edlUBqimVRwjKs2ExnwTryKchThOudrvIU5q5E4yyixrR+5l7eD9xIOMy551CdlZc4zX+oy7fca9IaPBkCzrspQXjGdnIB6CHjFYP0Cv8zjDsaXemOEv/uQtPP7w3bzpTf+J9sJMyLmwDMZ9IiGJG5of/okf4ZwdW/jyJz7DwXvv5ld/5N/zoh96Ha/86Z/ksosv4S1v/2u+9PVv0WpsoSiCIHBo+RicsWgpyIsRnZ5h6dg6w95+Lrz4fFozbcaFCYMlk/azOF4Fe8PL+DKxP7URneiJNutqfbuZUz3RRvAelEqItKOS1okTRa3WoFarkaYpWmuGwz6j0QiHJ01T0jhh0B2QZRkmt1jrgobnYITWkjjWFPk45GFKgdJIoYl1lW6W8qkvfpP1UcJcu8VFZ7e4dM8iKgmKKCJqMSZCxQlRLUJna2DHQeLVZ8FQ0woWQZpWyEfDknERhmDjpIJUkBdDtFZYY/FkoIIYWp6NkDqm1+uiVIRGMduMcSanNhuza/tTyl6VCuIg1sMoZ9Qb0c8NB3tDVtYfIDq8TjPt8NQrt7Da6dHrjxmPLP/6wXfy9S/+K6/5ge/l9a//IaKZGSIzIK6EaWa9vc4zvvcF7D5jC//7D/+chdzzsT9+G/d8/av8wP/3s/zxr/08H7zlc7zt7e+iPy6IkxoQ8lmtFYNhjyiKEE6Q1Ou4LKLZqNHpdLB5gY9DVSplSQdyDiUE1k/ox34T/OlPkt/eyPg3xMARxwstnLI1NJkXnU7ZuOA2pdQoFTEeZeT5ajnWnlCtVUgrNfI8D7NkKiaKIippk/F4TD7KMcYwGI4ZF2aa9E70TcPdZkFrZFRhOEr4/G0Ps7Se4GzB0y9f4Pw934sSA6KkwuNLBe/58MeQKmGmFXHDFbu54uJdjId9dJTgdINHD6/jVUqzHjPfrKLcAGcL0koNH9WQOgUvMMKTJBEIT2GyckTO4ylIkgjng0cYZwNqlZRh0WckHFEp72hEQSWK0XMJKSkVEdMqoBCe4fgAz3vWZbzgOVeQjQ3dbs7aWo+1To/HHt7LeP1Rvvq5D7B12w5GoxEIh1YxlaTGYq3FtgvnedUPv5Bb3vcxpJY88I1P8ys/dSvP+b7v4xk3vYJfeePr+MgnbuFr3/gWw5Eh0hWkTkg0QSxOSkw2wNkRzXpKp9NDINFCIqTEYcOIVvmfpAStnwhC2MQg9U/iuafOsQq3iYUQdKniyOO8oDAZK2sdDAIVVWg0aiSVGGEKstGY4XhIo9EgEqFSUcYQV6pEwwwl46C0K0JxIKWkWqljXZCOHJqYga2StLaRFyMeOdxjue9YrKY4WePzdz7A5+9apVKZYdx9mFqiufqqizH5GB+3uf+A57/96c2s9iVnbK3zsz9yHZed18Lka0SiwsFl+Ob9j7KwZTfz8/O0GjFz7QrVuiGWGSbrBGyKoMEeJ3Uq9aC5gJREkQh/yxek9YjCWgpblGImFqMlXlhiDUUxpKJTZJQRtz2zDU163jaecmkbWaYQtngMsgH5KEemKcO+5uC6RnvB+c/aQbr4bFaOrrI2yHlk/yHu/vIHOXz4Dp79spfxH7//KZy73fOJW77M0vIqw4EFYryIqFSbmKxDJAsiLVg5toQkwnlLkQ2n1G6EKtV9ROgxTpN3d9wInxIBqxMiDCAH2g2l+rV4wkb05t9roRSCEH+NMUihkVqTiApeKoqiYDDMWet0QSjq9TpRlARpIWsRSoeGswrCbb5U/2PTXJrUKtwp1pIXDicFg7GnN7SkTajWW3TW11nuC+ZbTVYHlltvfwTSnRRxE1V1bN1xFsNRAWhU1OTTX76Dx5dTRDTDnfcf4L5HV7nsop3EUYaMqzy6b4nffcvfIJMGSmsSZdi5rc0l55/FK172bJ5+zYXko04p5NHjkX17abQX2L5jESEdrTQlaloUI2zew9khcRLUgw3gRSjnXWGIYkmW98MoHB6pLKPRGlpAno+oJRFZVhDXBbpVYTAYBP125yiAAytLVHZE7Noyxxk+4pobzmd9VDA0hsHwYYbmINdcVOe83c9h/6E1jix1WV7uc/TYKsNxn5V8CeM71FWHvLcfxgd95I2QsoIvwripkDFWKCDGybjUA1NTAzslduUlQorjmtH+SeIUWukazozDdMVkfMeEWTGtEqxx5HnOcDhERRoVaarVKtVaFefC3ZjlBofFYSmKgIJHscJ4V45qBUabkBKlNCJOOLy0iveeHVsaVGt17ji2l6NrlovP28Xt3/gyBw930Y0zsSJCSkW9VikhkYRjS0O+8LV7EVGThfktHBsd474HDpO/5DoojqGRrHYNRDPEaZOt2xZZXzrI/Q8tc9d9y3zslrv45f/0o3zfq54HIueLt3+L//J7fwPRLNVaTKtZY7aV0q57nvesC3nN9z63HEMbo+OYceaRqo4QmjSWFGaEQCHjIFKHN0hX4H0J2YzHgSniHF4LokhQmBHGFBhjSJIK1mShDeYEY7eOFY4kFpjREOFjjFHMaM/WcxsUZ7Vxfo6s2MV4ZBiNz2HQW2VWHeCqsz31V13GoeWxX+9Z1nojekPLWneZYaEw1ITVdXKXIpPA+JiKF0tZqubIqajtxhyi3BjgeQLC57QqPNCbJY0hiSNiHbhEYTGTI5IeUR1j7QAZT3TfxRT3yrKsZFl64bxX3vvznXO3CCHmUQgpw9ybM4YoihhlBc5LUJb17hDvPdvmamzZvo2vftWxtGbo5g2++NX7MEXOM6+5nNvuepBs4Jht1ymKAhe1ueXL3+ToUocLL7+cKy+/in981108vPcI/bGiroMwbn8EudFsnWnyP97yuyg/YN/j+3nH332Iu751H//1rX/DeRdfyaUX76JXxGS0SZMtDMyA1QPHeHTvAOW6xLrDD776+WHoUwZ+WaUxx2c+fy/v+Ot/YMvCLD/1029gfq7N1756G/1Bxhk7t3DeWbPY8TqegrheY9R1xGnEaLyGyTMEBh0JdBSR5RmVtIV1jtGwSxJJfJZhjQ0KATYnlhLpDWRdAu9V4oqcShIzmwrUXIP+8Bi7ZmH3dWdiqbDeLzAuYjD2rK6PWevnHFke+ccOrfPgvr4YFAVSNTFShRFAtzFUIii5+yeLah2nYXqqMIj36J/83Ztp1FLajSozzQqzzSpz7QqzszXazYRKRdGq1zinodAx5HlGrVZlmI3xDmSklcLPkbsFp8R7C2dnZKSF1gFHmiD4eflvrdogExEry2vgLPPthN3bZomiiOWe4St3LXHHvUe4+LydXHXhFm75wq0stptUkmDYR/oRn/7KAygJz7nhCs7YtYt/TgWr3RGP7V/h8jMaIKocPdZFCMGO+RqLjSGNdMTZWxe56KKf4yd++td44KFDfPyTX+eKK6/k6NI6WZHzjGsu5Kfe8Gqk79LrHGX/Y3exZVaiySh8gSxXtDgreeDRNT5z635mZw/z7368TdUt8Obf+xv2H+xw9plbeOfbf4P55gxFNuDosQHv/qdbSJKEFzzzQs7c1mLcX6GwOUppVNqgbyLyPEfLKNCahUdHCusEsVYYk1M4S6LDRjYtPCrxWDsizwxWSaqJJhcGfJ9R1qGuYFS237bXNPMVwZ5tKddduYcH92X+Q5+6Sxzte5CtwICdDllMptvtyYp/J4TDE8OjKOcP9ZHRVg4PDfJYgXSrKA4j/KhMBgNfaq6e8QMvuZjXvvIZeAY4n1NLa/SHI6213uO9fS9OLOSZnzPGqI3dPKJMAmXwNg6EzBj4jOW1NYT0zDQkZ+2codaoct/DezlweJWxgeuvvYRxbx+YIfXqDI1qDSfh6/ce5qF9fXZt28lTr7maONEsbFnk0MF9PH5onSvPPRNLzPrQEMUJzYqgGo1w4wMIHbN19lwuv+x8Hnx0jYceOUKnl7O6PkTrmB07dnHF5ZcS6xHC9lHPugyRH2O0fohET1i0isJKVrseldSZ37qNxsx2VnqGXl4naS/w4L6jfPjjX+NHf/ilxHrIwXu/xd9/8Au4As4/Z5Hd20LrSuuIwksGA8u73/+veO951YuvZdtcBSFzhIwZFYrhKCeKQxsrwAcuDGeYDHyBEGOcVxST0TflqWHwsWe2ETMa50RRwjjLGWUDhg4uOHORXfORX+llwoXyLPDzhQ76EWIi1ySnNKgTPZT3/rT5mRZRPUy9OYdUQWlPYChcTkFOJAWH1o/xv9/9ZVrNGV763HMZjwfCO6GKwuxJ0vj93vs9tshVNh6KosgQIgra4mWPTSlHJCVeaYrcknvD8loX7x3tekCN6/U6ew8cRvqDLC7Ocf1TL+VLX/4yNh/Sbp+FiGIGmeHTn7uHXMzjoibv/dBH2bF9K0l1BsMy+w+u4uR5FIXnyEqPzMLsfA0thigZOgqKolSUkVgniZIqUqXESYtPf/orHDtyiMW5lLm24prLdnD9U7aHzkM52uQQ4GMOHFmm8IJ6vU6j3WLvvkcZjgUjq5DxLO/7yBd5xSu/h3a9ybHVMTJqEUeW2ZnFwFfSGmMcKm7Q73n+5ZZ7AXj+s65ju65gswylW9x+/17e8bfv5+wz5vipn/wxinHBl77wRWKtuPySc1iYibE4iOphgh+PcBkoi/YFxoyopRohTBAuFoJRd0hERiQLtLBYZXEux6OwvtiQg9yEbR2nNXucbtapZZK0dRtx1NogMgEqyPvIFGtyElKkShBC0e8P1Vy9PqeEXlDCvlc4u0fitLOGYjxGeI/wgaMtlCWWEmsKrAArLDpJGK0PWFs+QiUWzDcU9dRxwTk7OPK1hxB2xItvei6tesTSscMoXzDTaqHSNrd9+Ws88th+qpVFDj3+EB8/eB/GWJROUarGQ48eZFwIEJr1fo6XEVu3LuJdAG9VXCUziuWVLs4aFhZnkFKzuhIEaY8ePcKRQ/fhi3WEHXDjdWdx3RVvJtYKa7KSWCfJcsuhQ8sgwvs751jvjRjnliiNSJMqj+x7nH/91Dd43fc/n0PLfQoX0WzWaTQaIcEX4IREyZRhnqOSOeI4ptaao7DhIou4yaFlw2pPsDhOENEsq2srvPcjX0V5OHvPJWyvzyErlq/d/iCf/8KXUWbExedv55lPuwgpC2KhsNaQ2zE4iZIabwus6+OLLspYr0mE1ynKRzhUGAbGBkawd8fpPEzlH0pZpM3Uic1DNTrE0bIHddwuPJDSIp0h8QOe/4wL2bOrqWVR7EnixnulVAtSqjmwypsCX+SYIgsSiwStpoDEyyk1WUmNc4aV5WNEvo/0UE89sR+waz5GdB/h/LMWeeH1e8izAWur60QiZ77dYlBUuOXWb+KLLs995lN5+lU3sveRe1le7nJ4acy+ozmrKx1W1rtESZ1ef4S1nq3bd9CeW2B9ZURUW+Su+9f51oOHiRO46ILd9PodHtv7CNIP+cWf/0m2zHo6y3vZ+8i3uPDcRbwdkhU9kjjCeE+sYjrdgvX1AXhNq90kUp59+/bjCsOus9pcdvnlvP99h/jox7/ITS95Aetdh7WCVqtFa6aN1MuYTCBVgowrHDp8iP7QcNbcIo1aHS07WJVQFIJO11G4lPn5rVTrLVYfPoIREe3ZBmlzO7locP8jD/HO99/KyvIxds1Jnrtjd+imOE+RB4aFlgrjPdYaGpWEXqePLLpEZoyz1ts8FUKlCBFjhUbLJGBfKgqAqlel7nuQInClNIHdRCCcLPckiNgpnAt03smcmShHvKTPEMUy553d4oU3XqVT2dszP7vt/ZFK9hhnVZ7nQmAxWYYtMmw2RonJUOgkFTRh6wMKIS15PuKMHbP84s++BmcL2nVJ3j/G9VfsQOdPZ88ZC8ynI7r5iHy4RM2vsmtRc/+9d3H/vfcxX63z4hvP5bordjG6ag4naxxeNvzyb/056+sDOt116q2IXr9DpVLj2ErOJ794PwuzdfZ+/R7+199+nAMHDnLBeTt48fOvpbN6jKWlo0gR89SrL+Mpl23FZitIfxPKd3Gjw3gpKYosLCkysLLWYW29jxCCM3buQCnBysoK1hXs3tHmdT/wcj79qU9x7wN7efCxYyyvjUFI2u1mQPqNK7X1FbGusN4bIb2g2WwSx5rxaIxWMQWKpdUByJRWu00SVxgMLIWrkNa3EzW2c9eDj/G37/wonX7Ort1n8obXPo8ztmrs4BgKRZIk5HmOMSHPMrnB2hG1JOV7Xno9zx4mLHc9R5Y6fmm9z3o/p9vr0R2sUhiPKaRQQiBkAGQtEV6kGB/jScp9ivIUodBalJLTncdeuFIW0aJsn/naiNe98nla2d6endu3v7/ZmNmTF05LKUnjBFyBkRKBJRsPUIRJkiBmO9FB8AhhEd6QxIJUO1qtGIgRto8zOduagu990YU4m5MPHyfy8B9ecyO9gWBhW8Rjjx3gpuddwPbtOzl/J4w7D4W+Xm2WLa2U3Vsl37xnP4cOPs4WIsxoHZnM8ra/+gix9mjlGQx7OGfZvbPFb775x1iY9Ty27zDjcU69Oc9ap8uBQ5pGxVCPRelhQZTrP4xz6DhhMFynPxiAkixumcWanKNHj6IVzLUiLrlwOzc8/TI+8tFP8pF/uYXhOCxBWJibpZLGFL2gVxVHKV4krK70AM/8XJskjRmNHS5MfbHe7eGlpFGvooRnOHZ4WUVXF/jq7Y/ysU98jNWVAbsXK7z++5/NWTsrFMMjKGXxhQlbMZRC+ngq7uZdQSON2LlzhlpjkcJLssIxGueMCkOvP2JtdcB6b0i3N/arawOOrQ3p9DLWehlDY8R6USNzEifC3iJ7wiICPVl4qYQsKbiGRFuUGxDZVV77imfoubrZs21x9v3t1uweobQW3uGcIdIxJi/wxobxJWvCWjbp0TpGah0AURG2TxnrMc4h3BiKALxqXVJgi1WsCR0ArTXVpEIyE7F7S5XM9rjiwm1cd/W5oe1Aj3zUoZom5KMjJLrJz/zoTRw4/DR2bGtRqWte9KyLWO3D0kqH9W4fawv2nLWLG59xBa/7/hexc4sEOhw58ADFeJ2RjPjlN/0C9SrMtmK2zNY576w5fuQHnsPCTMJw0A3bJwQsrawipCfWsGVxDmdz9u17HO/GbN9aJ5Z9XnHTjXzu87fwhS99lUpaR2vNtm1zgZgHRJFiXDgqUrO8sob3MDMzi9JhkRMqYjQwDEaBSbKwMMdwOGCts47QdY6t9Hn/hz7BcDzmgvMv4rUvfwrnbJO48TGww3BzlzoS4bp6vAmqPdIVKJFTUSNatRHNVhutNYOxJMsNxsT0BxXyzNEfZvT7htxp1kea9XEN0p3+w5/5Jrffu194H5VTQ3KTrr9He+9JophxlqOkIIoiXNYjNsd41tPP1pec094zVzXv3751fk+l3tC+9ELeCzyW0SgPDWtTBEKgy8nzHCnzMm9TqCiaqv1aH75PExWa016WmuuBAqzK/XRZFqqTse3jvQhMhiyE0no1JYklxuZIIVBiwBlbKpx/1hnYIkdIx++96fsYjj1CxfSHA4SAufkG7UaMMT2K/jqV2gwiO8a5u2oMc8NKZ51hHw4dyrlj5PmchmdddwmzrZ2oKEKqCOcc+w89TpGPqNYazM/UMPmQzvoqcaI4f882zPgIT7/6DC49fxtfu2s/s3PbkdIzP9tAKocKA8rTxri1Fh1XMU5jiRG6QlJt0T3WZ2l1nbRSoT3TIEkjDh47RuFcaGgTpnh2bdvCnl1z5OsPEokh+CIk2YKS5Feu/xWiXKYFkgJTDMAOSKIa9XpCtVoBGTQljHE4K1AqYjQ2rK0M+eo3H8dUZvjK3ffxwEOPCeuTIMRSxjgmg7qizLFyY0s01eGLMdp1ueychn7lC6/Yk3Ds/VsWF/c0GjXtKfcM+gKlNUVe4IVCxRUSX6PWbFEUjuXuKr3egNEowyGIooQ4qaCSFCEjHJpq3SBlFV2ZDVQWG1gQWsswYSMc1UqC8EW5XiVwkKIoxaHxVhDFQfNqMB6io4KsPyrligYMzYBKtY7JPFsbFZJUI9Uy4/UxSVw2koervPg5V/HC591Ip29ZWR+wvNZneXmVlWNLLB1+mNmZWlgqm1mcyJHSkA+X0b7DQjNhcTamu3KA/tp+vO2zdT5F2DVa1SavfPkz+NaD78UVfRoV2LrQRAmDw1AYS5ykxLGn3a6Q5YaHHj/KsKgQ1Xbh0zqPH/4Gw+GQubkGO7bN0e2ulrx8x9VXnM8FF5zP37/7vdx55+08fvUc52yrM1hfoxIrsiwvNRf8Jh3R4MFipcNkNZYkFggKsrxfDvfCcJyRZxYpNdW0hrPwyKOPg6zzqU9/nS/ddUwMfSuQHt2ptUu1NcG0pVQIMrQdsli3vPolV51f48h7t25p7FncMqedc2SmIIrC6BZOhAWPIgIVE6UtqnXLeOxgpU+3v8x6Z0BWeKwDHWvSao0oqZEbgdBj1kaax5cOE9UXaTfrVKsxjXqFNIFaGtOoWWIlaDZSlHTo3BNpiAuBsxmJFUjpiJNaUDhRuhzvL5DeMBp2UUqRjTJsoUnSUJUWQCQlWbZGEtcoih5bGxW2tyPEOTNY2yaJL8KaazBZB5OvoyOP9TmYNb7/lddx/dOuRAhJKlbo23Weee0ullaW2TIjiNUQM+zzsudfwwc+9Bnu+uYjRMpQq4BWDqIwI1hkfZRe5pqnnMeHPvUo37p/L3/45x/i2c9+GktLe/nQBz8JwJb5Bs1azCgbkecjJEOuvGgL1z/tfO6+6wxuu+2rfPgTt/Ijr3ku1aRCka+XWFkgQ3oftpXhNsh+URSRVmKkKgstKRHlJt0oUug4JZKarD/m7rv303eLfOKLD/Klu5ZF38/gda2Ud9nQ8vfOTLXoS1ndkLAr1ycujl74mpuuf++Wtl1o1szc9q1zKo41pnDlFLAJ7jsvsMaGvMkKilxQuAid1mnPLSBkQr3Zp9Pp0h+OyQrDem+MGDgMCSqps2+p4DN3rOCiTARxEk8c45NIUE0iaqmk3ayghaVWiZhpN2jWU+q1lGajwsJcm0qqiTWkSUytmqJFGNNKRYyISsnI3FKPKvSGBVEcY3PH0IyoVetYa8A5XGYobEFai8Fa+r0CrRUIUyojBnwOlzFbj5k9bx6tNUXWZ9tChf/xB7/EKBujfB8zWkMpRS3W/Pov/QhfvPUO1laOsHVWY7IeAkecRDjr8bbHdddexEuee4R//sTX+NQtn+FzX/w8WkrwGc2K4LWvejZJZOj1+/TXjlGNC+YbBYlY4uUvuIaHHridux88xNfvOcSNV7TBDMPGrilXaqKcs8FiUV6dNGPoTY7QijRNwWtGQ8Ojjx+jl1W49c4j3HLbPjEW86hkhty6E+SRjp9q1VIFSR7pR8R2lZc+c/f7Lzsr2tNIhmrn9h0ijROEhzRRID0WM5V1VkphtcKrGONzciuRUZXWYkxzdpG5wZiVlRXW1tZZWeux3h1QGIGOa+jaDGa1wEWIQi+Sl1O3I4cQY4cbGCQGcdAgsSByJH0QgQkZhFQ87WbN4wtq1QrNespss0atmlCtxrRaFRrNKju3zhFrw9bFNonyNOoaXERmApAcKY/zBUkcsbY6DGIkQk+mrsqTL/HC4TODUqHKHfXzsBu7yMmtDTu1RUEUCazJwa9x5YUzXHnx83B5jsl6ZMM1jNvYbupNjnDH+Pk33MiZOxVf+PK3OLLcoRiPOGP7PK+66Zlcc/Ec4/4KWX+dQecAkfe0apas+yiXnLXAK55/LX/3kbv46Kfu5vwzrmXnTIti2MWX+l8hKm0AmNY6itziXdj86lzYwCYlKCnQWjIc5Bw6ssbhZc99ezM+8Mn7RI95vKqF9cVRTF7YjaUCx8l3E5J3gQNXcNlFe+594XMv3+PzfdqrJksd6I4G6GhMGkdI5dBRWEYU64gkUhgL1nmsl1ihkQoiHSFihUMz4xxZVjAYGbLco43E6iqWlO4wx8oqRtXwRFMmq1STFSplIihDM9s5gxSlbldh0RJWl41QMsEvGZztoMQa1mTEkQdXeKU9yhfUqgmJdsw0K8w0q8zN1JidrTI3U2dxYYZ2q067WaXVapCmmiTSRBqUEiAsWsvpzkLlIc9zoiglLystn4/RkcKVo+9ShuePh8tYGzoQ+WgQRuVUVOqfWpwxSJUh/DF+8BVP5WUveiZHl3tEQlKvCmL69FYfJYk08+2YV7306QDM1CzSrpN1erzgxks5sFRw++23c+sXvsArX3zNSarWZZaFhTBHoBRSh4IkYJeCKAo7u/LM0FkbsPfxNY51W/zDhz/N6ngGE9WQQge1ILuhV+oninab2Q0ChZSWWCoWt5+x586H1nQjjWj0Itp9RRI5Yu1IE0slFkiZI+wYiQ1hB4svFzAiHEpJlPA4U5CPC7x1bF3cQr02w2pnyJFjK/QKRZw2GJsurtxs4IUsKcKirGQ29r8YK4IGgUrKmB7YjMYZBB7lPV56hAry3DISDL1BKS98uWmsPwqCIo+vFgg/RvhRCHMi+KUoVlQSRa2a+HY9pd2uUE9jFuYaNJsps3MNZmcaNKsxzXpKo1mlVo2pJVHwUipM82vh8C7H5waECRgYkBWh0HE+rMANS87D/iFrA4erGB1Du4jtTUVRZNjxiCwfkGqDNyPqccyrXnxFIAgOV7D5sFxmYPh3Lz+Hm66fRZoewoyRIsiYU/b8pJRko7ADW6uYiRSwlIo0qZIVY3LjUFowGBrue+AgudjKu//lKxzqpkJETbwTWBmE6Exh0DrCYDd2I21a8qQntNXBuODmz301ksU6kcx8rCDSjjTRpDHU0ohGPaFZ0dQqmnotJk0Fs816eUFSKpWYOBLEWqClIlY1ZNwM69/qMBMbCtnGdjL6PmVtvcCLWmAyOocXKih6l83ekCOoqXDYxqOUKBIKKRyGqbI1QoughynAlCtzJ6s+cEFXXZZlMS4sD3fekHlPf+xYGhaCY2OEXyMSFkEeiHsi91IYIgWVVNOop9QqmvmZJs1Gwtxsi8X5JnPzbVrNKnMzTdqtGkksSKKgtaCVR0iH9wahCgQOL3JwFmNzjCnwNgupii1wdoTHYIzB5BlkI5D9Mt9zRCp4TjNaIdYDdsxosCkIx3hcAIF46J2YqlEHLNGWdPIABxnn8FIRRxFZlvHo3kOIaIbPfvYB7npwVRR6J8aXOlyAKWcZ3GZPJY7XOtXWFaAUUWWWsR2BiNHCi4FzyMJDbqeiGLIMmcKPy6VJlkgfJY6gUUlo1LVvVRWtekK7UaNdr9BqxrSaFVq1cIdX5heYqRiGHUXuHxNexEFNSGqMC9PkYqI6dpwAKyfrk3uPK5+rRJiRK0URp/qoAc8pu/MljWc6dyJ8oIqoOHw+tSG1hDUU3oapIAwIJ4TwZN7RGxmOjYNWhN87RDHAczSkFASUv5pG1GuJr1dTGvUKM+06czN1ZmfqLMzWabfqtOoRzVpCNRakUY1IeyBDmAJvR3gE1gikiMKmDRdGv2ypfRXCtA7eLhuFdcjWhpnCTXKf3jsKZ7GESW4lBUmaUqlUghxluQEWoemur5Lnmof2dfnXW27HyZ2gUqzZEGNTQqBUWK8stNokK7khOqIDfcPgdYwTVXRSDWpxxpZ6knK6ROA4UYky9I29B2NY6YxRa7kQboj0HRSWSFqvpSXSnkQ72vUqC/OztNuLdIuYo+sWL+NAiXYuDE5ukiQ8Fcf6uO83uV6L58Tdjkw33ckJa3tjb2KpB69L/VAvPdb5UoNLIIRGSIGXYWfORI9UCIFXntAFCzt2jLWlPFMo3TNrGI0dx4aZwFm0GiL8ekDd3RglPbH0Po2gVlPUK5L5mWqZ/yW0mxWazZRmNaHdSIm0ItVVIg1ahupZCRs2pZicOALcGOMseWGI4ygAnc6RJHEJMWgQOdY6XBGMoCiK0AMt1Z0ChVyRVupk+Yj+oIAkorACqRVIjTOmnGmQU23VUy0t19Z4lIwCEwFPWN9crg8pSV5ucvGcCyFlwo+ebPVAI0plOikLhHBYYylsJrQKC8xj7zlydMyDR4cg94OuQryIsbrcLSWmw7Un0V1PXNK4+UOcdjQpHKfaPATgT57gLXwpglBKWkpfJqVBUYC8VNpTSqM2HZ9zDmcdxoS9P0JGJesShLJl470RNm1MZJCEC0p75X7ZkYPV9RzfKZCHDIIeyq8RQq5HSe/rNU0lltQrmmY1otFIaFZj6pVgkJXY0qh4GlFBNQmKL1E8ItYRcaSQ0qClwJlg+N7ZIPHpcqzLsNYgRIwgMB9mZlo8fnA/Z5+xlSsu3sOX7i0QUSnoL8sF6sZjvQus08kQbOklfbnvUG+I/7ugdGcns7GujKGiJNGXg45eBBVDPxnRDhrmQYS1wNgoND01IOuMbVjRK7TCiSLsY/aece4C3yvAs5NNBBuxejM7cWIYm43pRA36EzjXEySYUyw/P1HMWYiwjCCEXrFpu5pHaz2V9zbWlFsePKARSgRsCxUMtNhY14aUSBW4UCBLuWCBV8G4S/XJcgrGgy9QMlCfBYahN0hrRGe9CNKaPkf5AVKuo3zhFTmJyqmqMXNNx+45SbMKWhrSRNOoJVTSiFo1pZpq4jio8jjniNIwJ1qtpESxIopVgEq0RKuYhbk2/V6f666+gK8/8HW8tIytwBWWJK0GiaaJJPmpzr0QaJ3EYYwLgXB+Q6wWMVWDk1JM1d2kmAjqB2uVekI/VggRl8uMwBQTdbcw9Fk4KGzYWqp0hNAeK0p1ZsFUPcXLqVpu8AAn7uKZ5A9uU6g8jRfzk+Xn05bDqRUKvA/Kf2HPcwjHk1zClT0LWY7tByEzifShfRFywqAnJpQMwCYbJ92V59CW6tOi1KpCyGmhIqRHyri8mYKoqtQTdVeL8A7rLAYzWbogpCsYFUO6o1UfpQqZVMhdF3zBeGzxZsygN6QX96kkinojpV6vkSQJcaypVlNUFFSUrS2QkS6/Npxz5jaWj9zFhefUOXdX3d+1b1VE8Tw2qk6JCkJG5bmXmzaWbAhuaWNMWGqkwFlX7pgRU0maE6cxNu9F9iWm5JzHezMVq58wCycy07bMTeKkFgY/TVBiMcaUB3aCJzquyvAnaYofl3+dZlePOAXp/9ReKyDSskxIndgwtsK7aSidztmVHo6p3KI9bgdNObW08bdLQ5NClwZnjlORduVel+lrZGDwWlueG6HKXYEhHAnvEMrhpAWfIoQQuqJ8tVFDG4EWObYYYFweyH7lGstIJ7RarZJK3aA105zqdVDKiRtjQAa4ZM/ZW1i/d4nnP/MiHn73l3wumsL7NIR+VaZHT7ArabIpEetBqLAfeWMx+EQ4YrN416aLXZ7kyQV2J2ylcJOFBGW5Zl2JeQgVhPcnWz83qwdMe6YChz8utAXcpwyNJywLOlm36fgVd6cTzJ9wti3+5NWMpVrLdIYuuJjjtsgGT72xwcJOt2wdzwW3bNp+duKyI+HKFCNc6A0ZbFWqipdnwotS6jvsB3Q+wAWRTgKckOX0x+vUazFxUqNei2g3UtqtKrNzTZqtGjMzYXAlijRxmqAjVXorj9BRkFnQkmqjylw74eJzYi48o8odj61BVAnUZiHw1k0/56mGWDUn5jGIU2+UOLEaO7FKO/Gq+NMrmZz42iearj2pMnyy+pnfwTj4KQcvN0MbpziOU/38xN8/ae0pL7/N55ebniqQ3pWRR5Va7wJbGHwRWky1eoX5dp3FxTaL820a9YRWu0alklCppMRpglIhokRJtIGmy7DK17qCJI0584ytdLoHed71F/DIwXtYt0OMqOC9IFIRZlKUnFKD9HQJsDiNgT0Z3cET3+fE8PZkDGnSjphM4m5aTv5Er9+MpRz/PHnSOo/NEMqTEdTfbEziVDfXd7qo/SSdqU0buTYJ655q023o11qUEszNNHy7OSZttNm6dZbtW+eo1yLqjUpI4qsxaRoTRYo4jknSSGhdLogQYcuFED5s2TCW3BToOKY9E9OoOS7es8C5u9v+rkf6gjjFSR30Vb3AnDTQGixEn5i7bDaAJ39ynvz6329nVKde9PQEW2BP8X7fTm3uO9kFtHlLw6m82unyue/2vJ3S0x33t0vSnjOBl0ZMc27n0W27K0S2Q5zC+tiReUUmNJ1BTpJCHBXEWpGkuYrjaLZWSVSSRFQqCWkCUgkiB1JGRFKHf1PN1VdewiduuYcXPvNyHnn8s6wWfWykMQWoMEd3Gp33CTR/gjjphhjbdyeIevwmsVOXpCeODE1n/094rpATLG1T9XGa92IzYHeaHOy0K9K+g58/kbF/u98d//MNhbxTpwZyU6Rw06UCgRUaY0WL2+9f2fbAQ6OtqcxoVGLSVFKvKur1iEYtpV4ztGoVmrVI1CtyPo39J+NovJhEufB2mSQCrTy1SkqcSJJqQpqmVKpV0iThoj1nURRdnnLBov/8PV0xsjW0ThBCh/bZcUl8uIb6ifaqfKd33ckKupw6zzpdwn3K5eYneAMpT0bfT4PKn3iRv10IfaKfne48neozn2rO7rs9v8cfu9gkxhGww7F17DuW4fPBEY1BMEC4HB15nM1EqiGJJYkWVBMt6tXItWrpcquZztUrid6y0KKWKhr1lGZDUqlECN9F6R5pGhNHCiFSKrUmL7/ppdx94GOYkSR3UOQ5aHXKa6o3DKCsdPxpMqnpVtUTkvlNxvCkw9wpkvfp70uqjBccn5v5kxdr+idK+TaF92lVK8R3JoO/+fmnMHqPnx7X6TzVE4XcExPzb5tSsLFjx5VLmywxGQ6iJlaEHUYSKHAI5fzQ5KgcxNgh+s7LNY56W1zi7RitBMIfRghLHGmqqaaaCl+vJrTrFZqNCvNzbaJI0ajPUp/dzZlnnecP3vmw8EoTJdF0rP8ktZnvZt/g8R7piSurE9H004WNky7eCaHspDtfPInq9VQe8LsXPP+O87t/08fmReDTtEEgdYxzRUlbkSAluTHgZVjbq8CUN6zftJZZKEcuwiiE956Bd3SGBt8dCSUc0nXALyPcI2hd3pe6iovnUDqlcOXElTj1ogE91aIU8vgmLpyAdB8/7TrFcY474f7ku3XTH/62IWia453iTi1/vrGsUzxxkfoEed2Jnu/JwBTHGdKmpewnntAn661OJwt0kkzQcSuPN59LWfLWgirh5DqF4fMgzWknO7O9nPZ4Q8uCqTaDdZPer0f4GOJKwNIw5baJoFsa0hSFLSIsAqF0wN7ERl7sTwWQPlnc5bgTvEmd/nR3779FdbnRCfi/9AgnGPEp3+sEAzxVfrb5Aj9Rcv+kjvUUON139xnlKfGxcNGZSh2ceB7k5LNschYejfARQvmpqt+kwPNlZ2ayANOLjRt08w2hp0vFT8RpmPamNydZGxueyn2EG/P6fPcn90Qg5ITkzh9XCYon9jinM6QTqjDBRm55vLeST+r4/XQ8xR+HvW2m/XxbYdjjugMnLkNyx+VUpzyWUkv09EY78ZpuEx6mpltyTzzfk4WcUoQJZ0+pvRF6PuWzy+8nr3cb59BvmgXT394YxGm1kcS/Vf7yJO7qk3qD/xfe6wlztSfhqTeH4uPOxf/Fnux/g5N0yhtzo5V1ikLkFFWvKx2NKG8yv0mqCL/R2jupOj/h8f8DMIAJhvevv44AAAAASUVORK5CYII=" alt="Made in UK Union Jack ribbon badge, matching the YourNextBed.com sticker" class="h-auto w-36 shrink-0 object-contain drop-shadow-lg">
+            <div class="mt-4 sm:mt-0"><h3 class="font-extrabold">Proud to support trusted UK manufacturers</h3><p class="mt-1 text-sm leading-relaxed text-blue-100">NBF membership and manufacturer claims should be shown only against products and suppliers where they can be verified.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-[#f4f0e7] px-4 py-14 sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-5xl flex-col items-center text-center">
+        <p class="text-xs font-extrabold uppercase tracking-[.2em] text-gold">Ready for a better night's sleep?</p>
+        <h2 class="mt-3 text-3xl font-black tracking-tight text-ink sm:text-4xl">Your next bed is waiting.</h2>
+        <p class="mt-3 max-w-xl text-slate-600">Explore the range and find the right fit for your home, your comfort and your budget.</p>
+        <a href="#products" class="mt-7 rounded-full bg-ink px-8 py-4 text-sm font-extrabold uppercase tracking-wide text-white shadow-lg transition hover:bg-navy">Shop the collection</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#04163e] px-4 py-10 text-white sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col justify-between gap-8 sm:flex-row sm:items-center">
+      <div><span class="text-2xl font-black tracking-tight">YourNextBed<span class="text-gold">.com</span></span><p class="mt-2 text-sm text-blue-200">What goes on under the covers is OUR business.</p></div>
+      <div class="text-sm text-blue-200 sm:text-right"><p>© 2026 YourNextBed.com</p><p class="mt-1">A design preview — store policies and contact details to be added.</p></div>
+    </div>
+  </footer>
+
+  <div id="bagPanel" class="fixed inset-y-0 right-0 z-50 hidden w-full max-w-md border-l border-slate-200 bg-white p-6 shadow-2xl" role="dialog" aria-modal="true" aria-labelledby="bagTitle">
+    <div class="flex items-center justify-between border-b border-slate-200 pb-5">
+      <div><p class="text-xs font-bold uppercase tracking-[.18em] text-gold">YourNextBed.com</p><h2 id="bagTitle" class="mt-1 text-2xl font-black text-ink">Your bag <span id="panelCount" class="text-slate-400">(0)</span></h2></div>
+      <button id="closeBag" class="rounded-full bg-slate-100 px-3 py-2 text-sm font-bold text-ink hover:bg-slate-200">Close</button>
+    </div>
+    <div id="bagItems" class="mt-6 space-y-4"><p class="text-sm text-slate-500">Your bag is empty. Add something lovely.</p></div>
+    <div class="absolute bottom-0 left-0 right-0 border-t border-slate-200 bg-white p-6">
+      <div class="flex justify-between text-lg font-black text-ink"><span>Subtotal</span><span id="bagTotal">£0</span></div>
+      <button class="mt-4 w-full rounded-full bg-ink px-5 py-4 text-sm font-extrabold uppercase tracking-wide text-white" onclick="alert('This is a static design preview. Checkout will be connected when the store is built.')">Continue to checkout</button>
+      <p class="mt-3 text-center text-xs text-slate-400">Demo basket only · No payment is taken</p>
+    </div>
+  </div>
+  <div id="bagBackdrop" class="fixed inset-0 z-40 hidden bg-ink/50"></div>
+
+  <script>
+    const bag = [];
+    const bagPanel = document.getElementById('bagPanel');
+    const bagBackdrop = document.getElementById('bagBackdrop');
+    const bagCount = document.getElementById('bagCount');
+    const panelCount = document.getElementById('panelCount');
+    const bagItems = document.getElementById('bagItems');
+    const bagTotal = document.getElementById('bagTotal');
+
+    function openBag() {
+      bagPanel.classList.remove('hidden');
+      bagBackdrop.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+    function closeBag() {
+      bagPanel.classList.add('hidden');
+      bagBackdrop.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+    function renderBag() {
+      const count = bag.reduce((sum, item) => sum + item.qty, 0);
+      const total = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      bagCount.textContent = count;
+      panelCount.textContent = `(${count})`;
+      bagTotal.textContent = `£${total.toLocaleString('en-GB')}`;
+      if (!bag.length) {
+        bagItems.innerHTML = '<p class="text-sm text-slate-500">Your bag is empty. Add something lovely.</p>';
+        return;
+      }
+      bagItems.innerHTML = bag.map((item, index) => `
+        <div class="flex items-center justify-between gap-4 rounded-xl border border-slate-200 p-4">
+          <div><p class="font-bold text-ink">${item.name}</p><p class="mt-1 text-sm text-slate-500">£${item.price} · Qty ${item.qty}</p></div>
+          <button data-remove="${index}" class="text-xs font-bold text-red-600 underline">Remove</button>
+        </div>`).join('');
+      bagItems.querySelectorAll('[data-remove]').forEach(button => {
+        button.addEventListener('click', () => { bag.splice(Number(button.dataset.remove), 1); renderBag(); });
+      });
+    }
+    document.querySelectorAll('.add-to-bag').forEach(button => {
+      button.addEventListener('click', () => {
+        const existing = bag.find(item => item.name === button.dataset.name);
+        if (existing) existing.qty++;
+        else bag.push({ name: button.dataset.name, price: Number(button.dataset.price), qty: 1 });
+        renderBag();
+        openBag();
+      });
+    });
+    document.getElementById('bagButton').addEventListener('click', openBag);
+    document.getElementById('closeBag').addEventListener('click', closeBag);
+    bagBackdrop.addEventListener('click', closeBag);
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeBag(); });
+  </script>
+</body>
+</html>
